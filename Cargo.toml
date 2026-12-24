@@ -1,0 +1,29 @@
+[package]
+name = "sigmaos-whodepends"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["SigmaOS Contributors"]
+description = "whodepends-compatible dependent-maintainer reporter (devscripts)"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-whodepends"
+license = "GPL-3.0-or-later"
+keywords = ["sigmaos", "os", "debian", "packaging"]
+categories = ["os"]
+publish = false
+
+[lib]
+name = "sigmaos_whodepends"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "whodepends"
+path = "src/main.rs"
+
+[dev-dependencies]
+pretty_assertions = "1.4"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

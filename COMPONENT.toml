@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-whodepends"
+tier = 3
+stability = "beta"
+language = "rust"
+description = "whodepends-compatible dependent-maintainer reporter (devscripts)"
+license = "GPL-3.0-or-later"
+upstream = []
+
+[contract]
+provides = ["whodepends", "sigmaos-whodepends"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "none"

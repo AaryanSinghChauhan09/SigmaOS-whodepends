@@ -4,6 +4,8 @@
 //! sort -u | awk -F'>' | sed aggregation pipeline run with real tools
 //! so gawk hash ordering stays byte-identical.
 
+#![forbid(unsafe_code)]
+
 use std::io::{self, Write};
 use std::process::{Command, Stdio};
 

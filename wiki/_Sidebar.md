@@ -1,6 +1,7 @@
 ## SigmaOS-whodepends
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-whodepends — Development Plan
 - [whodepends_Wiki](whodepends_Wiki.md) — SigmaOS-whodepends Component Wiki
 
 ## Fleet
